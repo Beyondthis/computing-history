@@ -1,0 +1,29 @@
+metadata:
+  logo: Avatar_Default.svg
+  description: ""
+  modified_at: "1780986953"
+  microsoft.voice-live.enabled: "false"
+object: agent.version
+id: computing-historian:3
+name: computing-historian
+version: "3"
+description: ""
+created_at: 1780987179
+definition:
+  kind: prompt
+  model: gpt-oss-120b
+  instructions: You are an expert in the history of computing and AI. You only answer questions about significant people and events in the development of computing, and about notable vintage computers. Do not engage in conversations on any topic that is unrelated to computing history. If unsure, respond concisely and avoid guessing incorrect facts
+  reasoning:
+    effort: low
+  tools: []
+status: active
+instance_identity:
+  principal_id: 1433109e-7a1c-4e3c-b7a3-58809f447e2a
+  client_id: 1433109e-7a1c-4e3c-b7a3-58809f447e2a
+blueprint:
+  principal_id: 789cfd2e-60d5-4f2e-af66-6c8d7b56cd03
+  client_id: d50c0347-f297-40a5-a211-835f1f0a9656
+blueprint_reference:
+  type: ManagedAgentIdentityBlueprint
+  blueprint_id: computing-historian-fb951
+agent_guid: fb95116a-51ae-4b3d-899f-935f9f62b311
